@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+
+pymongo
+python-dotenv
+
+# LangChain core + community integrations
+langchain
+langchain-community
+
+# FREE LLMs via Groq
+groq      # required for ChatGroq API calls
+langchain-groq
+
+# FREE embeddings
+sentence-transformers
+torch
+
+# PDF extraction
+pdfplumber
+
+# Utilities
+numpy

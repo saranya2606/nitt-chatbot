@@ -1,0 +1,87 @@
+NIT TRICHY – Department of Electrical and Electronics Engineering (EEE)
+========================================================================
+
+1. OVERVIEW & HISTORY
+---------------------
+- The Electrical and Electronics Engineering (EEE) Department at NIT Tiruchirappalli was established in 1964.  
+- The department offers undergraduate (B.Tech), postgraduate (M.Tech), and research-level programmes (M.S. / Ph.D.) in various fields of electrical and electronics engineering.  
+
+2. ACADEMIC PROGRAMMES
+-----------------------
+
+B.Tech – Electrical & Electronics Engineering  
+- Full-time, 4-year undergraduate programme.  
+- The department publishes a detailed syllabus. For recent batches (from 2015 onwards) a “Flexible Curriculum” scheme is in place; the latest syllabus update is for students admitted 2024–25 onwards.  
+- The curriculum covers core and elective courses, labs, and projects covering fundamentals and advanced topics in electrical/electronics engineering.
+
+Postgraduate Programmes  
+- M.Tech specializations offered: Power Systems; Power Electronics.  
+- The department supports research-level studies: M.S. (by research) and Ph.D. across various domains of EEE.
+
+3. ACADEMIC FOCUS & RESEARCH AREAS
+-----------------------------------
+The EEE Department emphasizes teaching and research in multiple domains, including but not limited to:
+
+- Power systems and power electronics  
+- Renewable energy and electric energy conversion systems  
+- Control systems and systems & control engineering  
+- Electrical machines and drives  
+- Smart grid technologies, power quality, transmission line protection  
+- Instrumentation, measurement, and power system monitoring  
+- Research in wide-area monitoring, fault detection, renewable integration, inverter and converter systems, signal processing for power systems  
+
+The department blends traditional electrical engineering disciplines with modern research — ensuring both foundational strength and contemporary relevance.
+
+4. FACULTY & ADMINISTRATION
+----------------------------
+
+Head of Department (HOD):  
+- Dr. V. Sankaranarayanan — current HOD (as per latest public information).  
+
+Some notable faculty members and their areas of specialization:
+
+- Dr. N. Kumaresan — Professor, specialization in Power Systems and Renewable Energy / Electric Conversion Systems.  
+- Dr. S. Arul Daniel — Professor (Higher Administrative Grade), specialization in Power Systems.  
+- Dr. M. Jaya Bharata Reddy — Professor, active researcher in power systems, transmission line protection, smart grid monitoring, fault detection and power-quality studies.  
+- Dr. Sishaj P. Simon — Associate Professor.  
+- Dr. S. Senthil Kumar — Professor.  
+
+The department has a substantial and diverse faculty base covering traditional and emerging areas in electrical engineering.
+
+5. LABORATORIES & FACILITIES
+-----------------------------
+The department maintains labs and facilities to support practical learning, experiments, and research. One key lab:  
+
+- Power Systems Laboratory — a hardware-equipped lab (not mere simulation) offering real-time experimentation on power systems. This gives students hands-on exposure to equipment and real-world power engineering problems.  
+
+Other labs and facilities (as per departmental resources) support courses and research in power electronics, control, instrumentation, and system-level experimentation.
+
+6. RESEARCH OUTPUT & CONSULTANCY
+--------------------------------
+- Faculty of EEE are actively engaged in research on smart grids, renewable energy integration, transmission-line monitoring and protection, power quality, adaptive protection schemes, power system stability, and grid-connected converters.  
+- The department has published in reputed journals and conferences, covering topics like wide-area disturbance monitoring, PMU-based protection schemes, wavelet/S-transform based fault detection, renewable energy systems, inverter controls, and more.  
+- Through research and consultancy, the department contributes to both academic knowledge and industry-relevant solutions, especially in power systems and renewable energy engineering.
+
+7. ADMISSIONS & FEES (UG)
+--------------------------
+- Admissions to B.Tech (EEE) are through national-level entrance procedures (like other NIT courses).  
+- As per one external source, a cited fee structure for B.Tech in EEE lists nominal fees (this may refer to institutional estimate and may vary).  
+
+8. DEPARTMENT STRENGTHS & REPUTATION
+------------------------------------
+- The EEE department has a long history (since 1964), combining tradition and modern evolution.  
+- With a broad spectrum of academic programmes (UG → PG → Research), a diverse faculty with expertise spanning core and advanced electrical engineering topics, and well-equipped labs, the department is well-positioned to offer quality education and research.  
+- Its research output in power systems, renewable integration, smart grids, and power quality makes it relevant to current energy and infrastructure challenges.  
+
+9. STRUCTURE & SUPPORT SYSTEM
+------------------------------
+The department includes: academic programme coordination, laboratories for practical and research work, faculty with diverse expertise, support for postgraduate and doctoral research, and links to consultancy and industry-relevant research.  
+
+10. LIMITATIONS & PUBLIC INFORMATION GAPS
+-----------------------------------------
+- Public information gives only a subset of faculty profiles and research work; complete internal details (all labs, all ongoing projects, full staff directory) may not be available publicly.  
+- Placement statistics, detailed student output, and certain infrastructural metrics are not comprehensively listed.  
+- For in-depth use (e.g. retrieving all publications, ongoing projects), further internal / department-level data would be needed beyond public web pages.
+
+END OF FILE
+========================================================================

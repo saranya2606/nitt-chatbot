@@ -1,0 +1,98 @@
+NIT TRICHY – Department of Computer Science & Engineering (CSE)
+=================================================================
+
+1. OVERVIEW & HISTORY
+----------------------
+- The Department of Computer Science and Engineering (CSE) at NIT Trichy was established in 1982.
+- It offers undergraduate, postgraduate, and research-level programmes in various computing domains.
+- The curriculum is frequently revised to align with industry demands and academic advancements, including the adoption of a flexible curriculum scheme for recent batches.
+
+2. ACADEMIC PROGRAMMES
+-----------------------
+
+B.Tech – Computer Science & Engineering  
+- Duration: 4 years (full-time).  
+- Typical intake: approximately 70 students per year.  
+- Curriculum includes core and elective courses in programming, systems, hardware, theory, networking, and artificial intelligence.  
+- Students must complete a minimum of 159 credits under the most recent curriculum regulation.
+
+Postgraduate & Research Programmes  
+- M.Tech programmes in specialized areas of Computer Science and Engineering.  
+- The department supports M.S. (by research) and Ph.D. programmes across a broad spectrum of computing research topics.  
+- Research opportunities include systems research, AI/ML, networks, cloud computing, and data-centric fields.
+
+3. VISION, ACADEMIC FOCUS & CORE AREAS
+----------------------------------------
+The department emphasizes a balanced computer science education that includes:
+
+- Programming Languages  
+- Computer Architecture  
+- System Software  
+- Operating Systems  
+- Networking Technologies  
+- Artificial Intelligence and Machine Learning  
+- Theory of Computation and Algorithms  
+- Distributed Systems  
+- Database Systems  
+
+The goal is to produce graduates who excel in conceptual understanding, system design, algorithmic thinking, and emerging computing technologies.
+
+4. FACULTY & ADMINISTRATION
+----------------------------
+
+Head of Department (HOD):  
+- Dr. Kunwar Singh
+
+Selected Faculty & Areas of Specialization (subset):  
+
+- Dr. S. Selvakumar (Professor HAG): Networking, Security, High-Speed Networks, Distributed Computing  
+- Dr. N. Ramasubramanian (Professor): Computer Architecture, Digital Systems, Embedded Systems  
+- Dr. Rajeswari Sridhar (Professor): Artificial Intelligence, Machine Learning, Deep Learning, NLP, Cloud Computing  
+- Dr. E. Sivasankar (Associate Professor): Data Warehousing, Data Mining, Web Technologies, Big Data Analytics  
+- Dr. Sai Krishna Mothku (Assistant Professor Grade I): Wireless Ad-hoc Networks, IoT, WSN, Cloud/Fog/Edge Computing  
+- Dr. C. Mala (Professor): IoT, Wireless Sensor Networks, Machine Learning, High Performance Computing, Network Security  
+- Dr. Oswald C (Assistant Professor): Data Mining, Machine Learning, NLP, Human–Computer Interaction, Computational Social Good  
+
+The department has a large faculty base with expertise spanning traditional computing, emerging technologies, and interdisciplinary domains.
+
+5. CURRICULUM & SYLLABUS FRAMEWORK
+------------------------------------
+- The B.Tech programme follows a structured core + elective + laboratory curriculum.  
+- Flexible curriculum scheme introduced for recent batches allows students to tailor electives based on interests.  
+- Core courses include Programming, Computer Architecture, System Software, Operating Systems, Networking, Algorithms, Artificial Intelligence, and Database Systems.  
+- Students complete projects, labs, seminars, internships, and electives as part of graduation requirements.
+
+6. RESEARCH, INDUSTRIAL CONSULTANCY & OUTPUT
+----------------------------------------------
+- The department actively participates in industrial consultancy and R&D activities.  
+- Faculty publish widely in areas such as Cloud Computing, Wireless Networks, IoT, Artificial Intelligence, Deep Learning, Machine Learning, Data Mining, Security, Embedded Systems, and High-performance Computing.  
+- Research groups exist internally focusing on AI, networks, IoT, cybersecurity, big data, and algorithms.  
+- The department frequently collaborates with government agencies, research organizations, and industry partners.
+
+7. PLACEMENT, REPUTATION & DEMAND
+-----------------------------------
+- The B.Tech CSE programme is one of the most sought-after programmes at NIT Trichy.  
+- Historically, CSE has maintained excellent placement records with high average and maximum salary packages.  
+- Students are recruited by leading product companies, multinational corporations, research labs, and startups.  
+- Recruiters often include Google, Microsoft, Amazon, Adobe, Qualcomm, Oracle, and many others.
+
+8. DEPARTMENT STRUCTURE & SUPPORT
+-----------------------------------
+The department consists of:
+- Academic programme coordinators  
+- Research groups and advanced laboratories  
+- Computing labs with high-end systems  
+- Facilities for networking, IoT, machine learning, and software development  
+- Support for student societies, technical clubs, and coding competitions  
+- Access to institute-level Central Computing Facilities  
+
+The department maintains up-to-date curriculum documentation, faculty profiles, and programme details on its official pages.
+
+9. NOTES / LIMITATIONS
+------------------------
+- Some specific details such as full lab inventory, ongoing projects, and internal departmental processes may not be fully available publicly.  
+- Placement numbers vary year to year and are not always published department-wise.  
+- Visiting faculty, retired faculty, and adjunct staff details may not be included in public listings.
+
+END OF FILE
+=================================================================

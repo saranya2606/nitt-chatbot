@@ -1,0 +1,32 @@
+# Python virtual environment
+myenv/
+venv/
+.env/
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS-specific junk
+.DS_Store
+
+# Log files
+logs/
+*.log
+
+# MongoDB dump files (if any)
+dump/
+
+# Jupyter notebooks checkpoints (if used)
+.ipynb_checkpoints/
+
+# Node modules (if backend uses any JS tools)
+node_modules/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo

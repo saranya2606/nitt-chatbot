@@ -1,0 +1,30 @@
+ATTENDANCE POLICY (B.Tech and Other Applicable Programmes)
+===========================================================
+
+1. Minimum Attendance Requirement
+---------------------------------
+- Students must have **at least 75% attendance** in each course to be eligible to appear for the final assessment examination.
+
+2. On-Duty (OD) Allowance
+--------------------------
+- A maximum of **10% attendance relaxation** may be granted under the **On Duty (OD)** category.
+- OD may be granted for officially approved activities such as:
+  - Institute representation (technical, sports, cultural events)
+  - Academic events authorized by the department or institute
+  - Training or internships approved during the semester
+
+3. Consequence of Low Attendance
+--------------------------------
+- Students with **less than 65% attendance** in any course are **not permitted** to write the final assessment.
+- Such students are awarded a **‘V’ grade** for that course.
+- A student receiving a **‘V’ grade must compulsorily redo the course**, including:
+  - Attending all contact hours,
+  - Completing all assessments of the repeated course,
+  - Fulfilling attendance requirements.
+
+4. Eligibility for Final Assessment
+-----------------------------------
+- Only students satisfying the above attendance norms (including OD concession, if applicable) are allowed to appear for the end-semester examination.
+
+END OF FILE
+===========================================================

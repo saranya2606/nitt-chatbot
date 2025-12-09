@@ -1,0 +1,106 @@
+NIT TRICHY – ADMISSION PROCEDURE (UG, PG, Research & Other Programmes)
+========================================================================
+
+1. OVERVIEW
+------------
+NIT Trichy admits students into a variety of programmes — undergraduate (B.Tech / B.Arch), postgraduate (M.Tech / M.Arch / M.Sc / MA / MCA / MBA etc.), and research (M.S. by Research, Ph.D.). Admission to each programme is based on national-level entrance examinations (or equivalent eligibility criteria) and centralized counselling processes. Institute does not offer “direct admission” — selection is merit/score-based through recognized entrance + counselling or selection procedures.
+
+---
+
+2. UNDERGRADUATE PROGRAMMES (B.Tech / B.Arch)
+-----------------------------------------------
+
+### Eligibility Criteria  
+- Candidate must have passed 10+2 (or equivalent) with **Mathematics and Physics** as compulsory subjects.  
+- Additionally, must have passed one of: Chemistry / Biotechnology / Biology / Technical / Vocational / Computer Science–Vocational / Electronics-Vocational / Information Technology-Vocational / Agricultural / Engineering Graphics / Business-Vocation / Computer Applications-Vocational / Biology-Vocational / related subject (varies per notification).  
+- Minimum academic performance threshold (or top-percentile criteria) as per national counselling norms applies.  
+
+### Entrance Exam  
+- Admission is based on a valid score in JEE Main (for engineering / architecture) for the relevant year.  
+- Following JEE Main results, seat allocation is done through the common counselling body — Joint Seat Allocation Authority (JoSAA), and if seats remain vacant, via its successor/ad hoc counselling.  
+
+### Admission Process Steps  
+1. Appear in JEE Main and obtain a valid rank.  
+2. Register for JoSAA, fill choices (branches / specializations / institute preferences).  
+3. Seat allotment as per rank, preferences, seat availability, category, and eligibility criteria.  
+4. If allotted a seat in NIT Trichy — accept seat, pay seat acceptance fee, and report to campus in given timeframe for document verification and admission confirmation.  
+5. After verification, admission and enrollment in the chosen programme is confirmed.  
+
+### Branches & Programmes  
+- NIT Trichy offers multiple B.Tech branches under UG — conventional engineering disciplines (Engineering branches) and certain specialized programmes (e.g. Architecture through B.Arch).  
+- B.Arch (if applicable) follows similar eligibility via JEE Main (with relevant paper) and JoSAA counselling.
+
+---
+
+3. POSTGRADUATE PROGRAMMES (M.Tech / M.Arch / M.Sc / MA / MCA / MBA etc.)
+---------------------------------------------------------------------------
+
+### M.Tech / M.Arch  
+- Admission is based on valid score in GATE (Graduate Aptitude Test in Engineering) for engineering subjects.  
+- Seat allocation across NITs (including NIT Trichy) is handled through a centralized counselling system — Centralized Counselling for M.Tech / M.Arch / M.Plan / M.Des (CCMT).  
+- After counselling and seat allotment, candidates must report to NIT Trichy for document verification and admission confirmation.  
+
+### M.Sc (and similar postgraduate science degrees)  
+- Admission via national-level entrance exams appropriate for the discipline (e.g. for science courses, relevant entrance such as IIT JAM may be used, when applicable, following national counselling systems such as Centralized Counselling for M.Sc / M.Sc (Tech) (CCMN)).  
+- Applicants must qualify in the qualifying degree (Bachelor’s) and selection criteria set by the institute.  
+
+### Other Programmes (MA, MCA, MBA, etc.)  
+- For MA: admissions may be via national-level entrance exams relevant to the course (e.g. entrance test for MA).  
+- For MCA: admission through the common entrance for MCA courses — for example via NIT MCA Common Entrance Test (NIMCET) when NIT Trichy offers MCA.  
+- For MBA: admission via a standard entrance exam for management courses (when offered).  
+
+### Research Programmes (M.S. by Research, Ph.D.)  
+- Applicants must hold a valid qualifying degree (B.E./B.Tech for M.S.; Master’s / M.Tech / equivalent for Ph.D as per discipline).  
+- Selection often involves shortlisting based on academic records and/or national-level exam scores (if applicable), followed by a Department-level written test and interview / viva voce conducted by the Departmental Research Committee.  
+- For Ph.D., candidates may apply as full-time or part-time (sponsored / external) based on eligibility guidelines.  
+
+---
+
+4. COMMON NOTES & GENERAL Conditions
+-------------------------------------
+- There is **no provision for direct admissions** into flagship courses — all admissions proceed strictly through national-level exam + counselling / selection.  
+- Applicants must meet **eligibility criteria** (qualifying exam + required subjects + minimum marks/percentile or board-percentile criteria, depending on counselling norms).  
+- Seat allocation depends on **rank / score, category (General / OBC / SC / ST / EWS / PwD), seat availability, and preference order** in counselling.  
+- After seat allotment, candidates must complete **document verification, fee payment, and reporting to campus** within the specified timeframe to confirm admission.  
+- For postgraduate and research programmes, valid entrance exam scores (where required), adherence to application deadlines, and prompt completion of admission formalities are mandatory.  
+- For certain categories (e.g. sponsored / part-time Ph.D), additional norms apply regarding eligibility, employment status, external guides, and research privileges.  
+
+---
+
+5. FEE STRUCTURE & Deposit (Indicative for UG)
+-----------------------------------------------
+
+- NIT Trichy publishes a fee structure for each batch; for example, there are **annual fees**, and **one-time fees** including admission fee, campus development fee, refundable deposits, etc.  
+- Students admitted must pay the applicable fees and deposit as part of the admission formalities, as per prevailing fee circular.  
+
+(Exact amounts vary per year, seat type, and branch — refer to latest fee circular for up-to-date information.)
+
+---
+
+6. ADDITIONAL ADMISSION SCHEMES & NOTES
+---------------------------------------
+- For management / postgraduate / research courses requiring external national entrance tests (like GATE, JAM, NIMCET, CAT, etc.), admissions are through the corresponding centralized counselling mechanisms — CCMT, CCMN, NIMCET, etc.  
+- For certain courses, application may require additional steps such as form submission on institute’s portal, fee payment, supporting documents upload, written tests / interviews, and seat acceptance after counselling.  
+- NIT Trichy may offer supernumerary or special-category seats (e.g. female supernumerary seats, PwD seats, home-state vs all-India quotas) — seat allotment adheres to national counselling and reservation norms.  
+
+---
+
+7. WHY Use This Document — For RAG Chatbot Knowledge Base  
+----------------------------------------------------------
+This document covers:  
+- Eligibility criteria for all categories of courses (UG, PG, Research)  
+- Entrance exams required for each programme  
+- Counselling / seat-allocation process and seat acceptance procedures  
+- Fee & admission formalities overview  
+- Research-programme admission norms (written test + interview)  
+- General guidelines including document verification, seat confirmation, and admission integrity  
+
+This makes it ideal for answering user queries like:  
+- “How can I get into NIT Trichy B.Tech?”  
+- “What entrance exam do I need for M.Tech at NIT Trichy?”  
+- “What is the process for PhD admission at NIT Trichy?”  
+- “Is there direct admission to NIT Trichy?”  
+- “What documents/steps are needed after seat allotment?”  
+
+END OF FILE
+========================================================================

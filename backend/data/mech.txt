@@ -1,0 +1,126 @@
+NIT TRICHY – Department of Mechanical Engineering (MECH)
+==========================================================
+
+1. OVERVIEW & HISTORY
+---------------------
+- The Mechanical Engineering Department is one of the founding departments of NIT Trichy — established in 1964, among the first three departments at the institute.  
+- The department has maintained undergraduate, postgraduate, and research-oriented programmes across decades, evolving curricula, labs, and specializations to reflect modern engineering demands.  
+- It aims to produce versatile mechanical engineers capable of design, analysis, manufacturing, thermal-fluid sciences, and research across traditional and emerging domains.
+
+2. ACADEMIC PROGRAMMES
+-----------------------
+
+**B.Tech (Mechanical Engineering)**  
+- A four-year full-time undergraduate programme (8 semesters).  
+- The programme follows a structured curriculum with core courses, electives, laboratories, and project work. For recent admissions, a “Flexible Curriculum / NEP 2020” scheme is in place.  
+- Minimum credit requirement for degree completion (under standard curriculum) is 158–159 credits, encompassing core mechanical, elective, lab-work, and project credits.
+
+**Postgraduate Programmes (M.Tech)**  
+- The department offers M.Tech specializations such as Thermal Power Engineering and Industrial Safety Engineering.  
+- M.Tech allows students to specialize in advanced topics of thermal-fluid engineering, power systems, safety engineering, and allied areas.
+
+**Research Programmes (M.S. / Ph.D.)**  
+- The department supports doctoral and research-level studies across a broad range of mechanical engineering subfields: design, fluid mechanics, thermal sciences, manufacturing, dynamics, material science, etc.  
+- Students and faculty engage in sponsored research, consultancy, and development projects, often in collaboration with industry or external organizations.
+
+3. CURRICULUM & SYLLABUS STRUCTURE
+-----------------------------------
+- The curriculum is periodically updated; recent batches follow the “Flexible Curriculum / NEP 2020” regulation, aligning with modern educational reforms.  
+- Core fundamentals covered: Mechanics, Dynamics, Strength of Materials, Theory of Machines, Fluid Mechanics, Thermodynamics, Heat and Mass Transfer, Material Science, Manufacturing Processes, Design of Machines, CAD/CAE.  
+- Laboratories and practical sessions are embedded throughout semesters: workshops, manufacturing lab work, fluid/thermal labs, dynamics & vibrations labs, material testing, safety labs, etc.  
+- Electives allow specialization in areas such as thermal/fluids, manufacturing, design, safety, computational mechanics, dynamics, and system-level analysis.  
+- Final year includes project work (design/research), seminars, and possibly industry-linked internships or industrial training.
+
+4. FACULTY & ADMINISTRATION
+----------------------------
+- Head of Department (HOD): Professor S. Suresh (as per recent department head listing).  
+- Faculty comprises Professors, Associate Professors, Assistant Professors — a mix of experts in design, manufacturing, thermal sciences, fluid mechanics, materials engineering, vibrations & dynamics, and safety engineering.  
+- Example faculty: R. Prakash — Assistant Professor with specialization in biodynamics, composite materials mechanics, finite element analysis, structural health monitoring, condition monitoring of rotating machinery, mechanical vibration, and nonlinear mechanics.  
+- The department also includes technical staff, workshop technicians, laboratory instructors, and supporting staff for workshops and labs.
+
+5. LABORATORIES & FACILITIES
+-----------------------------
+The department maintains a comprehensive set of laboratories and facilities to support teaching, experimentation, and research:
+
+- Metrology Lab  
+- Thermal Lab (for heat transfer, thermodynamics experiments)  
+- Dynamics Lab (for dynamics, vibrations, machinery dynamics)  
+- Heat and Mass Transfer Lab  
+- Refrigeration & Air-Conditioning (R & AC) Lab  
+- Automobile Lab (for vehicle systems, automotive engineering)  
+- CAD & Simulation Lab (for computer-aided design, modeling, simulation, CAD/CAE)  
+- Safety Lab (for occupational safety, ergonomics, hazard testing — includes tests like impact sensitiveness, friction sensitiveness, thermogravimetric analysis, vibration measurement, and whole-body vibration analysis)  
+- Workshops and machine shops for manufacturing, welding, fitting, metal working, fabrication, foundry or forming work (as part of early-year lab exposure)  
+
+These labs facilitate hands-on learning in mechanics, manufacturing, automotive systems, thermal-fluid systems, safety engineering, and computational modeling.
+
+6. RESEARCH AREAS & SPECIALIZATIONS
+-----------------------------------
+The Mechanical Engineering department undertakes research in diverse areas, including but not limited to:
+
+- Fluid mechanics and fluid flow analysis  
+- Heat transfer, thermal energy systems, refrigeration and air-conditioning  
+- Automobile engineering and vehicular systems  
+- Computer-Aided Design & Simulation, design of experiments, design optimization  
+- Laser material processing, advanced manufacturing, material processing  
+- Composite materials, advanced materials mechanics, functionally graded materials  
+- Vibration analysis, dynamics, mechanical vibration, condition monitoring of rotating machinery  
+- Structural health monitoring, finite element analysis, computational mechanics  
+- Industrial safety engineering, safety systems analysis, occupational safety studies  
+- Thermo-fluid systems, thermal energy storage, heat exchanger design, thermodynamics  
+- Interdisciplinary and application-oriented research involving manufacturing, materials, thermal systems, and design  
+
+7. INDUSTRY CONSULTANCY, PROJECTS & COLLABORATIONS
+----------------------------------------------------
+- The department undertakes consultancy and testing work in industrial safety, material testing, manufacturing, and safety labs.  
+- Faculty and students may engage with external industry partners for design, manufacturing, safety audits, material processing, and applied research — providing real-world exposure and practical relevance.  
+- Industrial testing (on-site or in-lab), joint research programmes, and field studies are conducted involving faculty, technicians, and students — bridging academic learning with industrial needs.
+
+8. PLACEMENT STATISTICS & OUTCOMES
+-----------------------------------
+Placement data for recent batches (B.Tech Mechanical Engineering) shows:  
+
+| Batch / Session | Placement % (registered) | Maximum Salary (in LPA) | Average Salary (in LPA) |
+|----------------|--------------------------|-------------------------|--------------------------|
+| 2021–2022 | 80% | 27.0 | 9.53  
+| 2020–2021 | 74% | 22.0 | 8.70  
+| 2019–2020 | 87% | 28.0 | 9.16  
+| 2018–2019 | 81% | 21.28 | 8.23  
+
+For postgraduate M.Tech streams (Thermal Power Engineering, Industrial Safety Engineering), placement percentages vary — for example, a given batch showed ~77–91% placement depending on specialization.
+
+Mechanical graduates find employment in core mechanical firms, automotive, manufacturing, research & development, design & simulation, energy & power sectors, safety engineering roles, and also in cross-disciplinary roles in industry and research labs.
+
+9. DEPARTMENT AFFILIATIONS, STUDENT BODY & CULTURE
+-----------------------------------------------------
+- The department has a dedicated student body / department association (often organizing labs, workshops, design competitions, inter-department events, and peer collaborations).  
+- Students engage in hands-on lab work, design projects, workshops, manufacturing practice, safety training, industrial exposure, and collaborative projects across disciplines.  
+- Alumni of the Mechanical department occupy positions in industry, manufacturing companies, automotive firms, research labs, academic and educational institutions, consulting firms — contributing to the department’s legacy and network.
+
+10. ADMISSIONS, ELIGIBILITY & FEES (Overview)
+-----------------------------------------------
+- Admissions to B.Tech Mechanical Engineering are through national-level entrance (e.g. JEE-Main + centralized counselling), following institute norms for NITs.  
+- Seat intake is subject to regulatory seat allocation and seat matrix for each cohort.  
+- For postgraduate admissions (M.Tech), entrance via GATE or institute-level selection; research admissions (M.S./Ph.D.) follow standard Ph.D admission processes (written test / interview / research proposal).  
+- Fee structure (tuition + hostel/other charges) may vary each academic year and depends on seat category, hostel allocation, and other institutional charges.
+
+11. STRENGTHS & UNIQUE SELLING POINTS (USP)
+--------------------------------------------
+- Long legacy and foundation — one of the oldest engineering departments in NIT Trichy with institutional memory and mature curriculum.  
+- Broad coverage: design, manufacturing, thermal-fluids, materials, dynamics, safety, and research — enabling students to pick diverse career/research paths.  
+- Well-equipped labs covering manufacturing, thermal sciences, automotive, safety, CAD/CAE, dynamics, enabling both practical and theoretical learning.  
+- Active research and consultancy — including safety engineering, material testing, design optimizations, fluid/thermal systems — ensuring academic-industrial relevance.  
+- Balanced curriculum combining core mechanical fundamentals, electives, labs, projects, and research opportunities.  
+- Good placement outcomes for undergraduates; strong relevance for industries in manufacturing, automotive, energy, and research sectors.  
+- Opportunities for interdisciplinary collaboration (with metallurgy, materials, production, energy/environment departments) and industry-linked research/projects.
+
+12. PUBLIC INFORMATION LIMITATIONS & GAPS
+------------------------------------------
+- Full listing of all faculty members and their detailed research specializations is not consolidated in a single public page — only partial data is publicly browseable.  
+- Detailed list of all lab equipment, workshop machinery, and current research projects is not publicly available.  
+- Placement data beyond percentages and basic salary metrics (e.g. domain-wise placement, internship success rate, alumni tracking) is not publicly aggregated.  
+- Fee structure, seat matrix, eligibility criteria per category, scholarship / financial aid details vary and may not be up-to-date in public summaries.  
+- Postgraduate and Ph.D. programme details (such as specialization-specific curriculum, admission intake, research output) are less easily available; requires internal or department-provided documents for completeness.
+
+END OF FILE
+======================================================================

@@ -1,0 +1,76 @@
+COURSE PLAN (INTERNAL SERVER)
+===============================================
+
+Internal Course Plan Server Link
+--------------------------------
+https://cp.nitt.edu/filesview.php
+
+Overview
+--------
+The Course Plan (Internal Server) is an official academic resource used at NIT Tiruchirappalli.  
+It provides access to course plans uploaded by faculty for various undergraduate and postgraduate courses.  
+This portal is accessible within the institute network or via authenticated access.
+
+Purpose of the Course Plan
+--------------------------
+A course plan serves as a structured roadmap that outlines the design and delivery of a course.  
+It clearly communicates:
+
+- Course objectives  
+- Weekly topic distribution  
+- Learning outcomes  
+- Assessment components and weightage  
+- Reference materials and textbooks  
+- Laboratory schedules (if applicable)  
+- Policies on attendance, compensation assessments, assignments, and exams  
+
+Why the Course Plan is Important
+---------------------------------
+1. **Clarity for Students**  
+   - Students understand what is expected of them throughout the semester.  
+   - They gain insight into how assessments are distributed and how performance will be evaluated.  
+   - Helps them prepare in advance for quizzes, assignments, and exams.  
+
+2. **Guidance for Faculty**  
+   - Enables instructors to structure lectures, assignments, labs, and assessments in a consistent, logical manner.  
+   - Ensures the course is delivered in alignment with curriculum regulations and academic objectives.  
+   - Helps maintain transparency in teaching practices across the institute.
+
+3. **Academic Transparency & Accountability**  
+   - Establishes clear communication between students and faculty.  
+   - Ensures that all course-related expectations, rules, and evaluation schemes are formally documented.  
+   - Helps resolve ambiguity regarding course content, deadlines, and academic expectations.
+
+4. **Enhancing Academic Quality**  
+   - Thoughtfully prepared course plans contribute to improved learning outcomes.  
+   - Align course activities with programme outcomes and accreditation requirements.  
+   - Help maintain instructional consistency even if course instructors change.
+
+Typical Contents of a Course Plan
+----------------------------------
+A course plan generally includes:
+
+- Course Title and Code  
+- Instructor Name and Contact Information  
+- Course Objectives  
+- Course Outcomes (COs)  
+- Programme Outcomes (POs) mapping  
+- Detailed Week-by-Week Teaching Plan  
+- Textbooks and Reference Books  
+- Assessment Structure (quizzes, assignments, tests, final exam)  
+- Marks Distribution  
+- Lab/Practical Schedule (for lab courses)  
+- Attendance and Assessment Policies  
+- Additional Notes or Resources  
+
+Accessing Course Plans
+-----------------------
+Students and faculty can view course plan files through the internal server:
+
+**Internal Server Link:**  
+https://cp.nitt.edu/filesview.php
+
+The server lists course plan PDFs sorted by department, course code, and semester.
+
+END OF FILE
+===============================================

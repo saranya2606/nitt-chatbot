@@ -1,0 +1,108 @@
+SYSTEM OF EVALUATION (B.Tech)
+================================
+
+1. Programme Duration and Medium of Instruction
+-----------------------------------------------
+- The B.Tech degree programme spans 4 years (8 semesters).
+- The medium of instruction is English.
+
+2. Evaluation System
+---------------------
+- NIT Tiruchirappalli follows a Grade Point Average (GPA) system.
+- Evaluation is based on **relative grading** for both semester and supplementary examinations.
+- Courses include theory, laboratory, project, internship, and lecture-based formats.
+
+3. Number of Assessments
+-------------------------
+- Theory Courses: **4 to 6 assessments**
+- Laboratory / Summer Internship / Industrial Lecture Courses: **2 to 6 assessments**
+
+4. Weightage of Assessments
+----------------------------
+- Continuous Assessments during the session: **50–70%**
+- Final Assessment / End Semester Examination: **30–50%**
+
+5. Compensation Assessment Policy
+----------------------------------
+- The course plan must specify:
+  - Eligibility conditions for compensation assessment.
+  - Rules for students who miss regular assessments due to **genuine reasons**.
+- The instructor must clearly document this policy at the start of the course.
+
+6. Passing Criteria
+--------------------
+- A **minimum of 20%** must be scored in the **final assessment** for all courses.
+- The overall passing minimum is:
+  
+  **Maximum of (35% OR Class Average ÷ 2)**  
+- Students who do not satisfy this are awarded an **F** grade.
+
+7. Grade Points (Relative Grading System)
+------------------------------------------
+Grades and corresponding grade points:
+
+- S : 10  
+- A : 9  
+- B : 8  
+- C : 7  
+- D : 6  
+- E : 5  
+- R : 5  
+- F : 0 (Fail)
+
+8. Restrictions on Award of “S” Grade
+--------------------------------------
+- For B.Tech **theory courses**, “S” grade is limited to **maximum 10%** of students who appeared.  
+- For **laboratory courses and project work**, “S” grade is limited to **maximum 20%** of students who appeared.
+
+9. Absolute Grading Policy (Special Case)
+------------------------------------------
+Absolute Grading is used **when the number of students in a course is fewer than 10**.
+
+Mark Range → Grade Awarded:
+
+- 91–100 : S  
+- 81–90  : A  
+- 71–80  : B  
+- 61–70  : C  
+- 51–60  : D  
+- From Maximum(35% or Class Avg/2) to 50 : E  
+- Below Maximum(35% or Class Avg/2)      : F  
+
+10. CGPA Calculation
+---------------------
+CGPA = (Sum of (Course Credits × Grade Points Earned))  
+        ------------------------------------------------------  
+        (Sum of Credits of All Courses)
+
+11. Classification of Degrees
+------------------------------
+
+First Class with Distinction  
+- CGPA **8.5 or above**,  
+- Programme completed within **eight consecutive semesters**,  
+- **All courses passed in the first appearance**.  
+- Withdrawal from exam or authorized break of study does **not** count as appearance.
+
+First Class  
+- CGPA **6.5 to 8.5 (excluding 8.5)**,  
+- Programme completed within **nine semesters**,  
+- Includes authorized break of study if applicable.
+
+Second Class  
+- CGPA **below 6.5**,  
+- Programme completed within the **maximum permissible duration**.
+
+12. Withdrawal from Examinations
+---------------------------------
+- Students may withdraw from **all or some courses** of the current semester examinations.  
+- Withdrawal is permitted **only once** during the entire B.Tech programme.  
+- Withdrawal does **not** count as an appearance for degree classification.
+
+13. B.Arch Evaluation Notes
+----------------------------
+- Assessment and passing criteria for B.Arch courses such as **Core Studio, Studio-based subjects, Dissertation I & II, and Professional Training** follow the regulations specified under **B.9.7 to B.9.11 of the B.Arch 2019 Regulations**.
+- These rules are separate from B.Tech evaluation but are included here for reference.
+
+END OF FILE
+================================

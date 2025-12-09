@@ -1,0 +1,127 @@
+curriculum.txt
+====================================================================
+
+NIT TRICHY – CURRICULUM SUMMARY (B.TECH – FLEXIBLE CURRICULUM)
+
+1. OVERVIEW
+The Flexible Curriculum Framework defines the academic structure for all B.Tech programmes from the 2019–20 batch onward. It prescribes credit requirements, core and elective courses, laboratory components, internships, minors, honours, and evaluation-related academic expectations.
+
+2. VISION AND MISSION
+Vision: To develop globally trusted technical professionals through integrated learning and research, contributing to society and industry.
+
+Mission:
+- Offer multidisciplinary UG, PG, and doctoral programmes.
+- Create dynamic learning aligned with societal and industrial needs.
+- Promote innovation through academic–industry collaborations.
+- Support holistic student development.
+
+3. PROGRAMME STRUCTURE
+Every B.Tech programme consists of:
+- General Institute Requirements (GIR): 50 credits
+- Programme Core (PC): 49–55 credits depending on department
+- Electives (PE + OE): 42 credits
+- Essential Lab Requirements (ELR): 16 credits
+- Total Credits Required: 160 ± 3
+Optional:
+- Minor: Additional 15 credits
+- Honours: Additional 15 credits
+
+4. GENERAL INSTITUTE REQUIREMENTS (GIR)
+GIR includes foundational courses such as:
+- Mathematics (3 courses)
+- Physics with lab
+- Chemistry with lab
+- Engineering Graphics
+- Engineering Practice
+- Basic Engineering
+- Industrial Economics and Foreign Trade
+- English for Communication
+- Programming for Problem Solving
+- Energy and Environmental Engineering
+- Professional Ethics
+- Branch Introduction Course
+- Internship (mandatory)
+- Industrial Lecture (mandatory)
+- Comprehensive Viva
+- NSS/NCC/NSO (mandatory activity)
+
+5. CREDIT DISTRIBUTION ACROSS SEMESTERS
+Each department follows a predefined credit distribution across 8 semesters, typically 157–163 credits total. CSE, EEE, Mechanical, ECE, Civil, Chemical, MME, and Production have individual structures defined within the curriculum, but all align with the flexible credit model.
+
+6. ELECTIVES STRUCTURE
+Programme Electives (PE):
+- Department-specific advanced courses.
+- Students must complete a minimum of 8 PEs.
+
+Open Electives (OE):
+- Offered across all departments.
+- Includes online courses (NPTEL/SWAYAM), with a maximum of 12 credits allowed.
+
+Online Electives:
+- Up to 12 credits allowed.
+- Evaluated using absolute grading.
+
+7. ESSENTIAL LAB REQUIREMENTS (ELR)
+- Total of 16 lab credits.
+- Students can register for a maximum of 2 lab courses per semester.
+- Labs include computational labs, engineering labs, materials labs, electrical labs, environmental labs, etc.
+
+8. INTERNSHIP REQUIREMENTS
+- A mandatory internship of 2–3 months after the third year.
+- May be industrial or academic (IITs, IISc, NITs, foreign universities, R&D labs).
+- Evaluated in Semester VII through presentation and report.
+
+9. PROJECT WORK
+- Optional 6-credit project for degree requirements.
+- Students may choose either a project or two additional electives.
+- Project is mandatory for Honours students.
+
+10. COMPREHENSIVE VIVA
+- Conducted during the final year.
+- Two objective assessments, usually covering core engineering subjects.
+- The examination is similar to GATE-style patterns.
+
+11. MINOR PROGRAMME
+- Optional additional 15-credit programme.
+- Students complete a sequence of designated Minor courses from another department.
+- Minor title appears in the degree certificate.
+
+12. HONOURS PROGRAMME
+Eligibility:
+- Maintain a CGPA of 8.5 or above throughout the programme.
+Requirements:
+- 15 additional credits from PG-level or advanced Honours courses.
+- These courses cannot overlap with PC or PE requirements.
+- Honours courses are not counted toward the major CGPA.
+- Mandatory project component.
+
+13. GRADUATION REQUIREMENTS
+To obtain a B.Tech degree, a student must:
+- Complete 160 ± 3 credits.
+- Fulfil all GIR, PC, PE, OE, and ELR requirements.
+- Complete internship and comprehensive viva.
+- Meet attendance and evaluation criteria as per institute rules.
+Optional achievements:
+- B.Tech with Minor
+- B.Tech with Honours
+
+14. DEPARTMENT-SPECIFIC STRUCTURES
+Each department (Chemical, Civil, CSE, EEE, ECE, ICE, Mechanical, MME, Production) defines:
+- Programme Core courses
+- Programme Electives
+- Open Electives
+- Lab requirements
+- Semester-wise credit distribution
+- Optional specializations through electives
+These detailed lists vary but adhere to the Flexible Curriculum framework.
+
+15. KEY FEATURES OF THE FLEXIBLE CURRICULUM
+- Freedom to enroll in additional courses based on CGPA.
+- Ability to pursue Minor or Honours.
+- Cross-department electives enabling multidisciplinary learning.
+- Internship and project flexibility.
+- Supports credit transfer from online courses.
+- Structured for outcome-based education and accreditation compliance.
+
+END OF FILE
+====================================================================
